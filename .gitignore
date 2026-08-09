@@ -1,0 +1,6 @@
+# Simulation artifacts
+sim/sim_*
+sim/*.vcd
+
+# Misc
+**/.DS_Store
